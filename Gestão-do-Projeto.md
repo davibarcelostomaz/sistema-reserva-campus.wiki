@@ -17,12 +17,12 @@ Regras seguidas na gestão:
 
 | Integrante | Papel | Principais contribuições |
 |---|---|---|
-| Arthur Marques Franco | **Product Owner (PO)** | Priorização do backlog e definição das histórias de cada sprint |
-| Arthur Marques Franco | Desenvolvedor | [PREENCHER, ex.: configuração do projeto Django, modelo Espaço, modelo Reserva] |
-| Davi Barcelos Tomaz | Desenvolvedor | [PREENCHER, ex.: repositório no GitHub, integração dos Pull Requests] |
-| Guilherme de Sousa França | Desenvolvedor | [PREENCHER, ex.: testes de autenticação e de espaços] |
-| João Pedro Otoni Fornel | Desenvolvedor | [PREENCHER, ex.: restrição por perfil, listagem de espaços] |
-| Otávio Luiz Nogueira Pacheco | Desenvolvedor | Modelo de usuário com perfis, tela de cadastro de espaço, aprovação automática de professores, cancelamento de reservas, testes do calendário e revisão geral do sistema |
+| Arthur Marques Franco | **Product Owner (PO)** | Priorização do backlog e definição das histórias de cada sprint. |
+| Arthur Marques Franco | Desenvolvedor | Configuração do projeto Django, modelo Espaço, modelo Reserva. |
+| Davi Barcelos Tomaz | Desenvolvedor |  Repositório no GitHub, integração dos Pull Requests, interfaces visuais. |
+| Guilherme de Sousa França | Desenvolvedor | Testes de autenticação e de espaços, sistemas de notificações. |
+| João Pedro Otoni Fornel | Desenvolvedor | Restrição por perfil, listagem de espaços, sistema de calendário. |
+| Otávio Luiz Nogueira Pacheco | Desenvolvedor | Modelo de usuário com perfis, cancelamento de reservas,revisão geral do sistema. |
 
 ## Números do projeto
 
